@@ -1,0 +1,861 @@
+@font-face {
+    font-family: "Lobster";
+    src: url("resourses/fonts/Lobster-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("resourses/fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Eudoxus Sans";
+    src: url("resourses/fonts/EudoxusSans-Regular-BF659b6cb1d4714.ttf") format("truetype");
+}
+
+
+
+body:has(#nav:target) {
+    overflow: hidden;
+}
+
+body {
+    max-width: 1520px;
+    margin: auto;
+    font-family: "Inter";
+    font-size: 16px;
+    font-weight: 400;
+}
+
+h1,
+h4,
+p,
+ul {
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    border-bottom: rgb(224, 221, 221) 1px solid;
+    position: sticky;
+    top: 0;
+    z-index: 4;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 35px 70px;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+
+.nav-icon {
+    display: none;
+}
+
+.navbar-brand {
+    font-family: "Lobster";
+    font-size: 24px;
+    color: #000000;
+    text-decoration: none;
+    font-weight: initial;
+}
+
+
+.brand-name-dot {
+    color: #fc7703;
+}
+
+.nav-item {
+    font-weight: 500;
+    color: #000000;
+    text-decoration: none;
+}
+
+.nav-item-container {
+    display: flex;
+    gap: 30px;
+    margin: 0 auto;
+}
+
+.container-fluid {
+    display: flex;
+}
+
+.nav-icons {
+    color: black;
+}
+
+.navbar-icons-container {
+    list-style-type: none;
+    display: flex;
+    gap: 35px;
+}
+
+.nav-close {
+    display: none;
+}
+
+.guide-header-container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 80px 70px;
+    gap: 40px;
+}
+
+.guide-heading {
+    font-weight: 600;
+    font-size: 64px;
+    text-align: center;
+}
+
+.guide-img {
+    height: 40px;
+    width: 40px;
+    border-radius: 70%;
+}
+
+.guide-name {
+    font-weight: 700;
+    color: #000000;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-date {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    color: #00000099;
+}
+
+.profile-line {
+    width: 1px;
+    height: 40px;
+    background-color: rgb(228, 219, 219);
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.guide-description {
+    line-height: 28px;
+    color: #00000099;
+    text-align: center;
+    padding: 0px 100px;
+}
+
+.chef-img {
+    height: 600px;
+    width: 100%;
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+.cooking-img {
+    height: 400px;
+    width: 95%;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    object-fit: cover;
+}
+
+.question {
+    font-weight: 600;
+    font-size: 24px;
+}
+
+.answer {
+    line-height: 170%;
+    color: #00000099;
+}
+
+.quote {
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 150%;
+    color: #000000;
+}
+
+.quote-container {
+    background: linear-gradient(to right, #e7edee, #f5f6f7, #fcfcfc);
+    border-width: 1px 0px;
+    border-style: solid;
+    border-image: linear-gradient(to right, #d2d4d6, #f5f6f7) 1;
+    padding: 65px 25px;
+}
+
+.qa-main-container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.qa-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.space {
+    margin-bottom: 40px;
+}
+
+.space-bottom {
+    margin-bottom: 20px;
+}
+
+.inner-row {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    padding: 0px 150px;
+    gap: 30px;
+
+}
+
+.icon-heading {
+    font-weight: 600;
+    font-size: 14px;
+    color: #000000;
+    padding: 5px 0px;
+}
+
+.icons-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.share-icons-container {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 15px 0px;
+}
+
+.share-icons {
+    color: black;
+}
+
+.subscribe-container {
+    padding: 50px 70px;
+}
+
+.subscribe-container img {
+    width: 90%;
+}
+
+.subscribe-inner-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 60px 0px;
+}
+
+.subscribe-bg {
+    background-image: url("resourses/images/Mask Group (1).png");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    border-radius: 30px;
+}
+
+.corner-img {
+    position: absolute;
+    bottom: -80px;
+    object-fit: cover;
+}
+
+.corner-img.left {
+    height: 400px;
+    width: 409px;
+    left: -70px;
+    transform: rotate(25deg);
+}
+
+.corner-img.right {
+    height: 335px;
+    width: 410px;
+    right: -220px;
+    transform: rotate(30deg);
+
+}
+
+.leaf {
+    position: absolute;
+    height: 90px;
+    left: 1030px;
+    bottom: 85px;
+    transform: rotate(-40deg);
+}
+
+.inbox-heading {
+    font-weight: 600;
+    font-size: 48px;
+    color: #000000;
+}
+
+.inbox-description {
+    line-height: 28px;
+    color: #00000099;
+    text-align: center;
+}
+
+.email-container {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 21px;
+    padding: 13px;
+}
+
+.email-input {
+    font-weight: 500;
+    font-size: 14px;
+    border: none;
+    padding: 15px;
+}
+
+.email-input:focus {
+    outline: none;
+}
+
+.subscribe-button {
+    padding: 11px;
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+    border-width: 0px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+    padding: 70px;
+}
+
+.heart-img {
+    margin-top: 10px;
+}
+
+.recipes-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.recipe-heading {
+    font-weight: 600;
+    font-size: 36px;
+    text-align: center;
+}
+
+.recipe-card {
+    display: flex;
+    border-radius: 50px;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: space-evenly;
+}
+
+.recipe-img-container {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    background-position: center 0px;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+}
+
+.recipe-card-img {
+    position: relative;
+}
+
+.recipe-img {
+    color: black;
+}
+
+.recipe-name {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.recipe-time-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.recipe-details {
+    font-weight: 600;
+    font-size: 14px;
+    color: #00000099;
+}
+
+.like-container {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    height: 48px;
+    width: 48px;
+    border-radius: 30px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-list-container {
+    display: flex;
+    gap: 50px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: rgb(224, 221, 221) 1px solid;
+    padding: 46px 0px;
+}
+
+.footer-items {
+    font-weight: 500;
+    color: #000000;
+}
+
+.footer-name-container {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.copyrigts-container {
+    display: flex;
+    color: #00000099;
+    margin: 35px 0px;
+    justify-content: center;
+}
+
+.copyrights-span {
+    color: #f55159;
+}
+
+.footer-icons-container {
+    display: flex;
+    gap: 40px;
+    list-style-type: none;
+    position: absolute;
+    right: 70px;
+}
+
+.footer-icons {
+    color: black;
+}
+
+.copyrights-header {
+    font-family: Eudoxus Sans;
+    font-size: 18px;
+}
+
+.footer-main-container {
+    padding: 0px 70px;
+}
+
+
+@media screen and (max-width :1023px) {
+
+    .chef-img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .guide-description {
+        font-size: 16px;
+        padding: 0px 38px;
+    }
+
+    .guide-heading {
+        font-size: 50px;
+    }
+
+    .guide-header-container {
+        padding: 80px 40px;
+    }
+
+    .nav-item {
+        padding: 0px 10px;
+    }
+
+    .nav-icon {
+        display: block;
+        height: 40px;
+        position: absolute;
+        top: 28px;
+        right: 56px;
+        cursor: pointer;
+    }
+
+    .nav-container {
+        display: none;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 50%;
+        height: 100vh;
+        background-color: #e9ecef;
+        position: fixed;
+        z-index: 3;
+    }
+
+
+    #nav:target {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        gap: 20px;
+    }
+
+    .nav-overlay {
+        position: fixed;
+        inset: 0;
+        display: none;
+        z-index: 2;
+    }
+
+  
+    #nav:target~.nav-overlay {
+        display: block;
+    }
+
+    .nav-item-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 44px;
+    }
+
+    .nav-close {
+        display: block;
+        position: absolute;
+        right: 70px;
+        top: 30px;
+        font-size: 24px;
+        text-decoration: none;
+        color: black;
+    }
+
+    .recipe-main-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .inbox-heading {
+        font-size: 30px;
+    }
+
+    .inbox-description {
+        font-size: 14px;
+    }
+
+    .subscribe-inner-container {
+        padding: 30px 0px;
+        gap: 20px;
+    }
+
+    .email-container {
+        padding: 10px;
+        border-radius: 20px;
+    }
+
+    .inner-row {
+        grid-template-columns: 1fr;
+        padding: 0px 40px;
+    }
+
+    .cooking-img {
+        height: 280px;
+        width: 100%;
+    }
+
+    .quote-container {
+        padding: 45px 5px;
+    }
+
+    .quote {
+        font-size: 15px;
+    }
+
+    .share-icons-container {
+        flex-direction: row;
+        gap: 50px;
+    }
+
+    .icons-container {
+        gap: 15px;
+    }
+
+    .qa-main-container {
+        margin-bottom: 17px;
+        gap: 40px;
+    }
+
+    .question {
+        font-size: 20px;
+    }
+
+    .answer {
+        font-size: 16px;
+    }
+
+    .row {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 50px 40px;
+    }
+
+    .subscribe-container {
+        padding: 50px 40px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 45px;
+    }
+
+    .footer-list-container {
+        gap: 134px;
+    }
+
+    .footer-name-container {
+        gap: 12px;
+        align-items: center;
+    }
+
+    .copyrigts-container {
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .footer-icons-container {
+        position: static;
+    }
+
+    .footer-main-container {
+        padding: 0px 40px;
+    }
+
+    .copyrights-header {
+        font-size: 16px;
+    }
+
+}
+
+@media screen and (max-width :767px) {
+
+    .navbar {
+        padding: 20px;
+    }
+
+    .nav-icon {
+        top: 15px;
+        right: 27px;
+    }
+
+    .chef-img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 0px;
+    }
+
+    .nav-container {
+        width: 100%;
+    }
+
+    .guide-description {
+        font-size: 12px;
+        padding: 0 20px;
+    }
+
+    .guide-heading {
+        font-size: 30px;
+        padding: 10px;
+    }
+
+    .guide-header-container {
+        padding: 20px 0px;
+        gap: 25px;
+    }
+
+    .nav-close {
+        right: 42px;
+        top: 17px;
+        font-size: 20px;
+    }
+
+
+    .profile {
+        flex-direction: column;
+    }
+
+    .profile-line {
+        display: none;
+    }
+
+    .guide-name {
+        font-size: 14px;
+    }
+
+    .profile-date {
+        font-size: 14px;
+    }
+
+    .guide-img {
+        height: 30px;
+        width: 30px;
+    }
+
+    .inbox-heading {
+        font-size: 18px;
+    }
+
+    .inbox-description {
+        font-size: 12px;
+        line-height: 15px;
+        text-align: center;
+    }
+
+    .subscribe-inner-container {
+        gap: 20px;
+        padding: 30px 20px;
+    }
+
+    .subscribe-container {
+        padding: 0px;
+        margin-bottom: 30px;
+    }
+
+    .email-input {
+        font-size: 12px;
+        padding: 0px;
+    }
+
+    .inner-row {
+        grid-template-columns: 1fr;
+        padding: 0px 10px;
+    }
+
+    .cooking-img {
+        width: 100%;
+    }
+
+    .quote-container {
+        padding: 45px 15px;
+    }
+
+    .quote {
+        font-size: 20px;
+    }
+
+    .share-icons-container {
+        flex-direction: row;
+        gap: 50px;
+    }
+
+    .icons-container {
+        gap: 15px;
+    }
+
+    .qa-main-container {
+        margin-bottom: 0px;
+        gap: 40px;
+    }
+
+    .question {
+        font-size: 14px;
+    }
+
+    .answer {
+        font-size: 12px;
+    }
+
+    .space {
+        margin-bottom: 25px;
+    }
+
+    .recipe-name {
+        font-size: 14px;
+    }
+
+    .recipe-details {
+        font-size: 12px;
+    }
+
+    .row {
+        grid-template-columns: repeat(1, 1fr);
+        padding: 30px 10px;
+        gap: 15px;
+    }
+
+    .subscribe-bg {
+        border-radius: 0px;
+    }
+
+    .recipe-heading {
+        font-size: 20px;
+    }
+
+    .footer-list-container {
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 0;
+    }
+
+    .footer-name-container {
+        gap: 12px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .copyrights-header {
+        font-size: 12px;
+    }
+
+    .copyrigts-container {
+        margin: 20px 0px;
+    }
+
+    .footer-container {
+        gap: 30px;
+    }
+
+    .footer-description {
+        text-align: center;
+    }
+
+    .footer-main-container {
+        padding: 0px 3px;
+    }
+
+    .footer-items {
+        width: 50%;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+}
